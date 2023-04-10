@@ -27,7 +27,8 @@ A Git commit message consists of three parts: the subject line, an optional body
 #### Example:
     Implement enemy AI behavior for patrolling
 
-    This commit introduces a new enemy AI behavior script for patrolling in the game. The script allows enemies to move between predefined waypoints and react to the player's presence.
+    This commit introduces a new enemy AI behavior script for patrolling in the game. 
+    The script allows enemies to move between predefined waypoints and react to the player's presence.
 
     Related: #32
 
@@ -67,7 +68,8 @@ A Git commit message consists of three parts: the subject line, an optional body
 
     Add health pickup system for player
 
-    This commit adds a health pickup system to the game, allowing the player to collect health items to restore their health points. The system includes a pickup prefab, a health pickup script, and a player health manager script.
+    This commit adds a health pickup system to the game, allowing the player to collect health items to restore their health points. 
+    The system includes a pickup prefab, a health pickup script, and a player health manager script.
 
     Issue: #60
 
@@ -75,7 +77,8 @@ A Git commit message consists of three parts: the subject line, an optional body
 
     Fix incorrect rotation of animated characters
 
-    This commit fixes an issue where animated characters were incorrectly rotating during certain animations. The fix involves adjusting the character's local rotation in the animation controller.
+    This commit fixes an issue where animated characters were incorrectly rotating during certain animations. 
+    The fix involves adjusting the character's local rotation in the animation controller.
 
     Issue: #74
 
@@ -83,7 +86,8 @@ A Git commit message consists of three parts: the subject line, an optional body
 
     Refactor weapon management system for modularity
 
-    This commit refactors the weapon management system to make it more modular and easier to extend. The system has been divided into separate classes for weapon handling, shooting, and ammo management, making it easier to maintain and adapt for different weapons and use cases.
+    This commit refactors the weapon management system to make it more modular and easier to extend. 
+    The system has been divided into separate classes for weapon handling, shooting, and ammo management, making it easier to maintain and adapt for different weapons and use cases.
 
     Related: #85
 
@@ -91,7 +95,8 @@ A Git commit message consists of three parts: the subject line, an optional body
 
     Update Unity project setup instructions in README
 
-    This commit revises the project setup instructions in the README file to better reflect the current Unity version and project dependencies. Updates include new installation steps, asset import instructions, and a troubleshooting section.
+    This commit revises the project setup instructions in the README file to better reflect the current Unity version and project dependencies. 
+    Updates include new installation steps, asset import instructions, and a troubleshooting section.
 
     Issue: #92
 
